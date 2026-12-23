@@ -10,15 +10,17 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-Stash Finder remembers where your craft supplies are. It keeps the codes you type or paste, how many of each you have, the colors and notes you give them, your box names and sizes, your projects and the codes they need, and your appearance and paper size choices. All of it is worked out and kept on your iPhone or iPad. The app asks for no permissions. It reads the clipboard only when you tap Apple’s Paste button. It has no account, ads, analytics or server. Your boxes, codes and projects stay on your device and in your own device backup. They go elsewhere only when you save, share or print them.
+Stash Finder remembers where your craft supplies are. It keeps the codes you type, paste or read from a photo, how many of each you have, the colors and notes you give them, your box names and sizes, your projects and the codes they need, and your appearance and paper size choices. It also counts how often and on how many days you finish something, so that it asks for a rating only rarely. All of it is worked out and kept on your iPhone or iPad. If you photograph a list, the app asks to use the camera. That picture, or one you choose from your photos, is read on your device and is not kept or sent anywhere; choosing a photo needs no permission. The app reads the clipboard only when you tap Apple’s Paste button. It has no account, ads, analytics or server. Your boxes, codes and projects stay on your device and in your own device backup. They go elsewhere only when you save, share or print them.
 
 ### Sharing and services
 
 There is no sync. A backup file, a plain text list or a PDF of box labels is made only when you ask, and you choose where it is saved, shared or printed. The service or printer you choose then handles that copy. The single optional purchase is handled by Apple; Stash Finder does not receive your payment details.
 
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
+
 ### Keeping and deleting data
 
-Your boxes and projects stay until you delete them or the app. “Delete all saved data” in About &amp; Privacy removes your boxes, codes and projects from the device. Files you saved or shared elsewhere, printed labels and your own device backups are yours to remove.
+Your boxes and projects stay until you delete them or the app. “Delete all saved data” in About &amp; Privacy removes your boxes, codes and projects from the device. Your appearance and paper size choices stay until you delete the app. Files you saved or shared elsewhere, printed labels and your own device backups are yours to remove.
 
 ### This website and support
 
